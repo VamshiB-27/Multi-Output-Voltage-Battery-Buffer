@@ -47,16 +47,16 @@ Indian Institute of Technology Dharwad
   <tr>
     <td align="center">
       <a href="https://github.com/VamshiB-27">
-        <img src="https://github.com/VamshiB-27.png" width="80" height="80" alt="Vamshi B." />
+        <img src="https://github.com/VamshiB-27.png" width="80" height="80" alt="Vamshi B" />
         <br />
-        <b>Vamshi B.</b>
+        <b>Vamshi B</b>
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/mdatif5786">
-        <img src="https://github.com/mdatif5786.png" width="80" height="80" alt="Atif" />
+        <img src="https://github.com/mdatif5786.png" width="80" height="80" alt="Mohammed Atif Hamdan" />
         <br />
-        <b>Atif</b>
+        <b>Mohammed Atif Hamdan</b>
       </a>
     </td>
   </tr>
