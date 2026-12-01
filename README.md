@@ -3,7 +3,7 @@
 
 A battery-backed power supply R&D project designed to provide **+15 V, −15 V, and +5 V** regulated outputs for electronic circuits.
 
-The project covers power conversion, battery charging, backup power management, voltage regulation, circuit simulation, PCB development, and enclosure design.
+The project covers power conversion, battery charging, backup power management, voltage regulation, circuit simulation, and enclosure design.
 
 ## Project Resources
 
