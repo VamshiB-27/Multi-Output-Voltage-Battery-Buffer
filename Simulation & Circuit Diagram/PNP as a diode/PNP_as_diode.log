@@ -1,0 +1,16 @@
+LTspice 26.1.1 for Windows
+Circuit: D:\Vamshi\Vamshi\Education\IIT Dharwad\Semester\5th semester\Notes\Project RnD\Simulation\PNP as a diode\PNP_as_diode.net
+Start Time: Mon Oct 26 21:07:50 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.095 seconds.
+Total iterations: 2104
+
+Files loaded:
+D:\Vamshi\Vamshi\Education\IIT Dharwad\Semester\5th semester\Notes\Project RnD\Simulation\PNP as a diode\PNP_as_diode.net
+C:\Users\VCS\AppData\Local\LTspice\lib\cmp\standard.bjt
+
