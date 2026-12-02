@@ -14,7 +14,7 @@ The project covers power conversion, battery charging, backup power management, 
 | [Circuit Simulations](Simulation%20%26%20Circuit%20Diagram/) | Circuit designs and ideal diode simulation |
 | [Datasheets](Datasheets/) | Component datasheets |
 | [Prototype & Demonstration](Images%20and%20Video/) | Project images and demonstration videos |
-| 3D Enclosure | Box/enclosure model and mechanical design |
+| [3D Enclosure](https://github.com/VamshiB-27/Multi-Output-Voltage-Battery-Buffer/tree/main/3D%20Model) | 3D enclosure design, body and cap STL files, and model images |
 
 ## Design Targets
 
